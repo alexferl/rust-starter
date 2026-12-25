@@ -1,0 +1,18 @@
+[package]
+name = "rust-starter"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "A minimalistic, batteries-included Rust starter."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+fake = "5.1.0"
+
+[[bin]]
+name = "app"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

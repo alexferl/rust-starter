@@ -3,7 +3,7 @@
 # Alpine's default target is musl, which links statically. Building on the
 # target platform keeps rustc and the target libc in sync without a cross
 # toolchain.
-FROM rust:1.100.1-alpine AS builder
+FROM rust:1.101.0-alpine AS builder
 WORKDIR /build
 
 COPY Cargo.toml Cargo.lock ./
